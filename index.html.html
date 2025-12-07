@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batu Menangis - Cerita Rakyat Indonesia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Lora:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- 1. PENGATURAN DASAR --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Lora', serif; 
+            background-color: #f4f4f4; 
+            color: #2c3e50; 
+            overflow-x: hidden; 
+        }
+
+        /* --- 2. HEADER (Gambar 1) --- */
+        header {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to bottom, #87CEEB, #f4f4f4);
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .title-card img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* --- 3. CREDITS --- */
+        .credits-bar {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 40px 20px;
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            border-bottom: 5px solid #d35400;
+        }
+        .credits-bar h2 { font-size: 1.5rem; color: #f1c40f; margin-bottom: 10px; }
+        .member-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .member-pill {
+            background: rgba(255,255,255,0.1);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+        }
+
+        /* --- 4. SCENE CONTAINER --- */
+        .story-section {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .scene {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            min-height: 90vh; /* Satu layar penuh per adegan */
+            margin-bottom: 60px;
+            opacity: 0; 
+            transform: translateY(50px);
+            transition: all 0.8s ease-out;
+        }
+
+        .scene.active { opacity: 1; transform: translateY(0); }
+
+        .scene img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            border: 5px solid #fff;
+            margin-bottom: 25px;
+        }
+
+        .narrative-box {
+            background: #fff;
+            padding: 25px;
+            border-left: 5px solid #d35400;
+            width: 100%;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .dialogue-text { 
+            font-style: italic; 
+            color: #d35400; 
+            font-weight: 600; 
+            margin-top: 10px; 
+            display: block; 
+        }
+
+        /* Khusus untuk Ending Scene */
+        .scene-climax .narrative-box { border-left-color: #c0392b; background: #fff0f0; }
+        .scene-ending img { box-shadow: 0 0 40px rgba(255, 215, 0, 0.5); }
+
+        /* --- 5. FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #222;
+            color: #aaa;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 768px) {
+            .scene { min-height: auto; padding-top: 30px; }
+            header h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="title-card">
+            <img src="1.jpg" alt="Judul: Batu Menangis">
+        </div>
+        <h1 style="margin-top: 20px; font-family: 'Cinzel', serif; color: #2c3e50;">BATU MENANGIS</h1>
+    </header>
+
+    <section class="credits-bar">
+        <h2>Tugas Desain Media Digital (Topik 16)</h2>
+        <p>Mata Kuliah: Persepsi dan Desain Pesan | UNJ</p>
+        <div class="member-list">
+            <div class="member-pill">1. Ahmad Fahmi</div>
+            <div class="member-pill">2. Faiqah Yasmin</div>
+            <div class="member-pill">3. Nabila Salsabila</div>
+        </div>
+    </section>
+
+    <div class="story-section">
+
+        <div class="scene">
+            <img src="2.jpg" alt="Desa Terpencil">
+            <div class="narrative-box">
+                <p>Di sebuah desa terpencil di Kalimantan Barat, jauh dari keramaian kota, hiduplah seorang janda tua bersama anak gadisnya.</p>
+                <p>Alam di sana indah, namun hidup mereka tidak mudah. Gubuk mereka rapuh, seakan bisa roboh ditiup angin kapan saja.</p>
+            </div>
+        </div>
+
+        <div class="scene">
+            <img src="3.jpg" alt="Ibu Bekerja">
+            <div class="narrative-box">
+                <p>Sang Ibu adalah pekerja keras. Kulitnya terbakar matahari, tangannya kasar penuh goresan karena bekerja di ladang orang setiap hari.</p>
+                <p>Semua itu ia lakukan demi satu tujuan: agar putri semata wayangnya bisa hidup layak dan makan enak.</p>
+            </div>
+        </div>
+
+        <div class="scene">
+            <img src="4.jpg" alt="Darmi Cantik tapi Malas">
+            <div class="narrative-box">
+                <p>Berbanding terbalik dengan ibunya, Darmi tumbuh menjadi gadis yang sangat cantik jelita. Wajahnya bersinar, rambutnya hitam panjang terawat.</p>
+                <p>Namun sayang, sifatnya buruk. Ia pemalas, pesolek, dan tak pernah mau membantu ibunya barang sedikitpun.</p>
+            </div>
+        </div>
+
+        <div class="scene">
+            <img src="5.jpg" alt="Pertengkaran Bedak">
+            <div class="narrative-box">
+                <p>Suatu hari, Darmi membentak ibunya.</p>
+                <span class="dialogue-text">"Ibu! Bedakku habis! Belikan yang baru di pasar!"</span>
+                <p>Ibunya menjawab lirih, "Nak, Ibu sedang lelah."</p>
+                <span class="dialogue-text">"Aku tidak peduli! Pokoknya harus beli sekarang juga! Kalau tidak, aku tidak mau makan!"</span>
+            </div>
+        </div>
+
+        <div class="scene">
+            <img src="6.jpg" alt="Jalan ke Pasar">
+            <div class="narrative-box">
+                <p>Akhirnya mereka berangkat ke pasar. Darmi berjalan melenggang di depan dengan pakaian bagus seolah seorang putri raja.</p>
+                <p>Sementara ibunya berjalan terseok-seok di belakang dengan pakaian lusuh. Jarak di antara mereka begitu jauh, seolah bukan keluarga.</p>
+            </div>
+        </div>
+
+        <div class="scene">
+            <img src="7.jpg" alt="Warga Melihat">
+            <div class="narrative-box">
+                <p>Sesampainya di desa tetangga, semua mata tertuju pada mereka. Para pemuda terpesona melihat kecantikan Darmi, namun bingung melihat wanita tua di belakangnya.</p>
+            </div>
+        </div>
+
+        <div class="scene">
+            <img src="8.jpg" alt="Penyangkalan 1">
+            <div class="narrative-box">
+                <p>Seorang pemuda bertanya, "Hai gadis cantik, siapakah yang berjalan di belakangmu itu? Apakah itu ibumu?"</p>
+                <span class="dialogue-text">"Bukan! Dia bukan ibuku. Dia adalah pembantuku!" jawab Darmi ketus.</span>
+            </div>
+        </div>
+
+        <div class="scene">
+            <img src="9.jpg" alt="Penyangkalan 2">
+            <div class="narrative-box">
+                <p>Tak lama kemudian, seseorang bertanya lagi. "Hai manis, benarkah wanita tua itu ibumu?"</p>
+                <span class="dialogue-text">"Tentu saja bukan! Lihatlah dia, dekil dan jelek. Mana mungkin dia ibuku? Dia budakku."</span>
+            </div>
+        </div>
+
+        <div class="scene">
+            <img src="10.jpg" alt="Ibu Sakit Hati">
+            <div class="narrative-box">
+                <p>Hati ibu mana yang sanggup dihina darah dagingnya sendiri berkali-kali? Rasa sakit itu tak tertahankan lagi.</p>
+                <p>Sang Ibu berhenti berjalan. Ia duduk di pinggir jalan, mengangkat tangannya ke langit. Air matanya deras mengalir.</p>
+            </div>
+        </div>
+
+        <div class="scene scene-climax">
+            <img src="11.jpg" alt="Doa Ibu & Badai">
+            <div class="narrative-box">
+                <h3 style="color:#c0392b;">DUAR!</h3>
+                <p>Langit yang cerah mendadak gelap gulita. Petir menyambar. Angin kencang berhembus memutar.</p>
+                <span class="dialogue-text">"Ya Tuhan... Aku tak kuat lagi menahan hinaan ini. Anakku telah durhaka. Hukumlah dia. Berikan dia pelajaran."</span>
+            </div>
+        </div>
+
+        <div class="scene scene-climax">
+            <img src="12.jpg" alt="Kaki Membatu">
+            <div class="narrative-box">
+                <p>Darmi ketakutan. Tiba-tiba ia merasa kakinya berat. Perlahan, kulit kakinya yang mulus berubah warna menjadi abu-abu, mengeras, dan dingin.</p>
+                <p>Kaki itu berubah menjadi batu! Batu itu terus menjalar naik ke pinggang.</p>
+                <span class="dialogue-text">"Ibu... kakiku. Kakiku tidak bisa digerakkan!"</span>
+            </div>
+        </div>
+
+        <div class="scene scene-climax">
+            <img src="13.jpg" alt="Tangisan Terakhir">
+            <div class="narrative-box">
+                <p>Darmi menangis histeris. Namun terlambat. Nasi sudah menjadi bubur. Batu itu terus naik ke dada, leher, hingga akhirnya menutupi wajahnya.</p>
+                <span class="dialogue-text">"Ibu! Tolong aku! Maafkan aku, Bu! Aku janji akan jadi anak baik!"</span>
+            </div>
+        </div>
+
+        <div class="scene">
+            <img src="14.jpg" alt="Batu Menangis">
+            <div class="narrative-box">
+                <p>Kini, Darmi telah berubah menjadi patung batu sepenuhnya. Ia tetap berdiri di pinggir jalan itu.</p>
+                <p>Namun anehnya, dari mata patung batu itu, air terus menetes seperti air mata. Orang-orang menyebutnya <strong>"Batu Menangis"</strong>. Sebuah peringatan abadi agar tidak mendurhakai orang tua.</p>
+            </div>
+        </div>
+
+        <div class="scene scene-ending">
+            <img src="15.jpg" alt="Pesan Moral">
+            <div class="narrative-box" style="background-color: #e8f8f5; border-left-color: #1abc9c;">
+                <h3 style="color: #16a085;">PESAN MORAL</h3>
+                <p>Kisah ini berakhir tragedi. Akibat terus-menerus menyangkal dan menghina ibunya demi gengsi, Darmi menerima hukuman langsung dari Tuhan.</p>
+                <p><strong>"Hormatilah orang tuamu dalam keadaan apa pun. Ingatlah bahwa doa dari hati seorang ibu yang hancur mampu menembus langit seketika."</strong></p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        &copy; 2025 Mahasiswa Universitas Negeri Jakarta (UNJ) - Teknologi Pendidikan.
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.3 });
+
+        document.querySelectorAll('.scene').forEach((el) => observer.observe(el));
+    </script>
+
+</body>
+</html>
